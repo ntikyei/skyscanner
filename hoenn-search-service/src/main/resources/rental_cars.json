@@ -1,0 +1,8 @@
+[
+  { "city": "petalborough", "kind": "rental_car", "title": "Petalborough Drive Co." },
+  { "city": "petalborough", "kind": "rental_car", "title": "Greenway Rentals" },
+  { "city": "rustburg", "kind": "rental_car", "title": "Rustburg Wheels" },
+  { "city": "rustburg", "kind": "rental_car", "title": "Granite Mobility" },
+  { "city": "shaleport", "kind": "rental_car", "title": "Shaleport Auto Hire" },
+  { "city": "shaleport", "kind": "rental_car", "title": "Dockside Cars" }
+]

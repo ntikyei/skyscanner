@@ -1,0 +1,8 @@
+com\skyscanner\hoenn\HoennSearchConfiguration.class
+com\skyscanner\hoenn\model\SearchResult.class
+com\skyscanner\hoenn\web\SearchResource.class
+com\skyscanner\hoenn\health\SearchHealthCheck.class
+com\skyscanner\hoenn\HoennSearchApplication.class
+com\skyscanner\hoenn\model\Search.class
+com\skyscanner\hoenn\search\SearchCatalog$1.class
+com\skyscanner\hoenn\search\SearchCatalog.class

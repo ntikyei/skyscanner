@@ -1,0 +1,8 @@
+[
+  { "city": "petalborough", "kind": "hotel", "title": "Petalborough Gardens Hotel" },
+  { "city": "petalborough", "kind": "hotel", "title": "Verdant Stay Petalborough" },
+  { "city": "rustburg", "kind": "hotel", "title": "Rustburg Central Lodge" },
+  { "city": "rustburg", "kind": "hotel", "title": "Devon District Hotel" },
+  { "city": "shaleport", "kind": "hotel", "title": "Shaleport Seaview Suites" },
+  { "city": "shaleport", "kind": "hotel", "title": "Harborline Inn" }
+]

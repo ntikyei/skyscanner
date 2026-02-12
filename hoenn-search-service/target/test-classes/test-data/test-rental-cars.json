@@ -1,0 +1,5 @@
+[
+  { "city": "slateport", "kind": "rental_car", "title": "Breeze Rentals" },
+  { "city": "slateport", "kind": "rental_car", "title": "Harbor Cars" },
+  { "city": "rustburg", "kind": "rental_car", "title": "Granite Mobility" }
+]
